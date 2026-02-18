@@ -1,0 +1,7 @@
+const button = document.getElementById('btn');
+
+button.addEventListener('click', () => {
+    // Gumagawa ng random na kulay
+    const randomColor = '#' + Math.floor(Math.random()*16777215).toString(16);
+    document.body.style.backgroundColor = randomColor;
+});
